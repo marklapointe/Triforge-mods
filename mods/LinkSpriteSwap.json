@@ -9,15 +9,15 @@
     "cosmetic",
     "graphics"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/banner.png",
+  "icon": "https://github.com/marklapointe/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/icon.png",
+  "banner": "https://github.com/marklapointe/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/banner.png",
   "screenshots": [],
   "versions": [
     {
       "version": "1.0.1",
       "api": "14.0",
       "dependencies": [],
-      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/LinkSpriteSwap-1.0.1.tfmod",
+      "url": "https://github.com/marklapointe/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/LinkSpriteSwap-1.0.1.tfmod",
       "sha256": "a5521c5af67b0156643926a3d420ec41ee7b80d6c1dc29deee7a66b8cfcc2f90",
       "size": 59151,
       "date": "2026-12-22",
@@ -27,7 +27,7 @@
       "version": "1.0.0",
       "api": "14.0",
       "dependencies": [],
-      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/LinkSpriteSwap-1.0.0.tfmod",
+      "url": "https://github.com/marklapointe/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/LinkSpriteSwap-1.0.0.tfmod",
       "sha256": "c3cdf9689b3698d3de966c2bc2724ca74c2196efdceff1173d09d169f2dc5433",
       "size": 58397,
       "date": "2026-12-22",
