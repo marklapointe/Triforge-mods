@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Lejiww
 """What the catalogue's tools share: where things are, how an entry and a package are read, the rules of an id and
 of a version.
 
