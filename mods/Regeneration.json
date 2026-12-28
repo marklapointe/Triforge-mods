@@ -10,14 +10,14 @@
     "difficulty",
     "gameplay"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.2/icon.png",
+  "icon": "https://github.com/marklapointe/Triforge-mods/releases/download/Regeneration-1.0.2/icon.png",
   "screenshots": [],
   "versions": [
     {
       "version": "1.0.2",
       "api": "14.3",
       "dependencies": [],
-      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.2/Regeneration-1.0.2.tfmod",
+      "url": "https://github.com/marklapointe/Triforge-mods/releases/download/Regeneration-1.0.2/Regeneration-1.0.2.tfmod",
       "sha256": "6230dee06442a9eebc2d1790f3867de3e0e392d1d16331d9dbfab6623ff1faec",
       "size": 12128,
       "date": "2026-12-27",
@@ -27,7 +27,7 @@
       "version": "1.0.1",
       "api": "14.3",
       "dependencies": [],
-      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.1/Regeneration-1.0.1.tfmod",
+      "url": "https://github.com/marklapointe/Triforge-mods/releases/download/Regeneration-1.0.1/Regeneration-1.0.1.tfmod",
       "sha256": "ee214350cb948d4b4cdbed6bffbfd8a5b1875f0b4a10991479ea41f69d56578a",
       "size": 10392,
       "date": "2026-12-25",

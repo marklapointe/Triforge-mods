@@ -8,7 +8,7 @@ You can play alone, or online with others.
 > people have used it yet. Expect some faults: a wrong text or picture, an item shown badly, sometimes a seed that has to be
 > started again. Save often, and do not use it yet for a race that counts.
 >
-> Tell us what goes wrong: [open an issue](https://github.com/Lejiww/Triforge-mods/issues/new) with what you were doing, the
+> Tell us what goes wrong: [open an issue](https://github.com/marklapointe/Triforge-mods/issues/new) with what you were doing, the
 > version of the mod, and the seed's code or file.
 
 > It is a fan's work of its own: neither alttpr.com nor Archipelago nor Nintendo made it, and none of them answers for it.

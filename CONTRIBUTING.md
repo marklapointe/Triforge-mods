@@ -22,7 +22,7 @@ You need a GitHub account. That is all: no server, no release of your own, nothi
 - **Does your mod need such a file?** Then it asks the player for theirs: an empty folder where they put it, and a line in the
   description that says so. Never a link to download it.
 - **Screenshots** of your mod being played are accepted on its page: they show what the mod does.
-- **In doubt, leave it out**, or ask first in an [issue](https://github.com/Lejiww/Triforge-mods/issues).
+- **In doubt, leave it out**, or ask first in an [issue](https://github.com/marklapointe/Triforge-mods/issues).
 - **You answer for what you publish.** By opening a pull request, you say that everything in the package is yours or that you have
   the right to share it. The automatic check knows a ROM and the game's data; it cannot recognise a picture or a music, so each
   pull request is also looked at before it is merged.
@@ -63,7 +63,7 @@ You upload your file to your own copy of this repository (a *fork*), then ask fo
 straight here does not work: GitHub answers *"Uploads are disabled. File uploads require push access to this
 repository."*
 
-1. Make your copy: **[Fork](https://github.com/Lejiww/Triforge-mods/fork)**, at the top right of this page, then
+1. Make your copy: **[Fork](https://github.com/marklapointe/Triforge-mods/fork)**, at the top right of this page, then
    **Create fork**. You land on `github.com/YOUR-NAME/Triforge-mods`.
 2. **In your copy**, open the folder `incoming`, then **Add file** > **Upload files**.
 3. Drop your `.tfmod` there, keep **Commit directly to the `main` branch**, then **Commit changes**.

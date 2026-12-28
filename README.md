@@ -1,6 +1,6 @@
 # Triforge mods
 
-The catalogue of mods for [Triforge](https://github.com/Lejiww/Triforge). The Triforge launcher reads it to fill its
+The catalogue of mods for [Triforge](https://github.com/marklapointe/Triforge). The Triforge launcher reads it to fill its
 **Browse** page: players find a mod there, read about it and install it.
 
 > [!CAUTION]
@@ -49,7 +49,7 @@ All are installed from **Browse**, in the Triforge launcher.
 - Screenshots of the mod being played, on its page, are the one exception: they show what the mod does.
 - The automatic check finds a ROM or the game's data. It cannot recognise a picture or a music: each pull request is
   looked at and merged by hand, and the author answers for what they publish.
-- **You hold rights on something found here?** Open an [issue](https://github.com/Lejiww/Triforge-mods/issues) with the mod's
+- **You hold rights on something found here?** Open an [issue](https://github.com/marklapointe/Triforge-mods/issues) with the mod's
   name and what is yours: the mod is taken out while it is looked at.
 
 ## Listed does not mean reviewed

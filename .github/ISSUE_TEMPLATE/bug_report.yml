@@ -6,7 +6,7 @@ body:
       value: |
         Thank you for helping! One bug per report, and please look first if it is already reported.
         **Never attach a ROM or any file of the original game**: the report would be deleted.
-        If the bug is still there with every mod turned off, it is Triforge's own: [tell it there](https://github.com/Lejiww/Triforge/issues).
+        If the bug is still there with every mod turned off, it is Triforge's own: [tell it there](https://github.com/marklapointe/Triforge/issues).
   - type: input
     id: mod
     attributes:
