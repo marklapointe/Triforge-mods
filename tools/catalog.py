@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Lejiww
 """What the catalogue's tools share: where things are, how an entry and a package are read, the rules of an id and
 of a version.
 
@@ -36,6 +38,7 @@ MAX_PICTURE = 4 * 1024 * 1024            # what the launcher reads of a picture
 PICTURE_TYPES = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 FORBIDDEN_EXTENSIONS = (".sfc", ".smc", ".swc", ".fig")
 FORBIDDEN_NAMES = ("zelda3_assets.dat", "zelda3.sfc")
+MOMENTS = (".tfbench", ".tfreplay")                          # recordings: they hold saved moments of the game, its graphics and sounds included
 GAME_TITLES = (b"THE LEGEND OF ZELDA", b"LA LEGENDE DE ZELDA", b"ZELDANODENSETSU")   # what the game's ROM calls itself, at 0x7FC0
 GAME_DATA = b"Zelda3_v0"                                     # how the game's data begins
 TEXT_LIMITS = {"name": 80, "author": 80, "description": 4000, "license": 80, "changes": 8000, "website": 400}
@@ -173,6 +176,9 @@ def read_package(data):
             lower = name.lower()
             if lower.endswith(FORBIDDEN_EXTENSIONS) or lower.rsplit("/", 1)[-1] in FORBIDDEN_NAMES:
                 return package, ['it holds a ROM or the game\'s data ("%s"): a mod never ships them' % name]
+            if lower.endswith(MOMENTS):
+                return package, ['it holds a recording ("%s"): a benchmark or a replay keeps saved moments of the game, its graphics '
+                                 'and sounds included, so the catalogue takes none. Take it out of the package' % name]
             if name in names:
                 return package, ['it holds "%s" twice' % name]
             names[name] = info
